@@ -142,7 +142,6 @@ suivant.addEventListener("click", () =>{
     suivant.style.display = "none";
     barre.style.width = `${(reponseCourante / questions.length) * 100}%`
     count++;
-    
     if(reponseCourante < questions.length){
         countNumber.innerHTML = `${count} / ${questions.length}`;
         afficherQuestion();
