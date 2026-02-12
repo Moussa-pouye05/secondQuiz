@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QUIZ</title>
+    <!-- CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<style>
+    body{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+    }
+    .choix{
+        display: block;
+        background-color: blue;
+        margin-top: 8px;
+        text-align: left;
+        width: 100%;
+        border-radius: 10px;
+        color: white;
+        font-weight: bold;
+        padding: 8px 16px;
+        transition: all 0.3s ease-in-out;
+        
+    }
+    @media (min-width: 768px) {
+        .choix{
+            font-size: 22px;
+            padding: 10px 20px;
+        }
+    }
+    .incorrect{
+        background-color: red;
+    }
+</style>
+<body>
+    <button class="commencer px-4 py-2  text-white md:px-8 md:py-4  bg-green-500 rounded-md">Commencer</button>
+    <div class="container hidden w-full md:w-[90%] lg:w-[40%] h-auto bg-[#0062FC]  p-2 rounded-md border-b-2 m-4 border-slate-300">
+        <div class="flex items-center justify-between px-4 py-2 border-b-2 border-slate-300">
+            <div class="text-slate-300 text-sm  lg:text-lg font-bold uppercase">quiz chronometre</div>
+            <div class="timer px-2 py-1 bg-white text-md font-bold text-[#0062FC] flex items-center justify-center ">23</div>            
+        </div>
+        <div class="barre-cont w-full h-2 md:h-4  bg-slate-300 mt-4 rounded-md overflow-hidden">
+            <div class="barre w-0 h-full bg-green-500 transition-all duration-1000 ease-in-out"></div>
+        </div>
+        <div class="count-number text-center mt-2 text-slate-300 font-bold ">0/4</div>
+        <div class="question text-sm lg:text-lg text-slate-300 font-bold p-2 md:leading-10 md:mb-4 md:text-[20px]">1.Ma premiere question ?</div>
+        <div class="reponse"> </div>
+        <div class="score text-sm lg:text-lg md:text-md text-slate-300 font-bold p-2 hidden ">30</div>
+        <button class="suivant px-4 py-2 hidden text-white bg-green-500 rounded-md mt-4 w-full transition-all md:px-4 md:py-4 ">Suivant</button>
+        <div class="flex items-center justify-between gap-4">
+            <button class="annuler px-4 py-2 hidden text-white bg-red-500 rounded-md mt-4 w-full ">Annuler</button>
+            <button class="recommencer px-4 py-2 hidden text-white bg-blue-500 rounded-md mt-4 w-full ">Recommencer</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>    
