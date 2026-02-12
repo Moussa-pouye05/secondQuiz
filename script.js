@@ -65,7 +65,7 @@ const barre = document.querySelector(".barre");
 
 let reponseCourante = 0;
 let score = 0;
-let time = 40;
+let time = 59;
 let timerInterval;
 let count = 1
 
@@ -123,7 +123,7 @@ function showScore(){
 }
 function showTimer(){
     clearInterval(timerInterval);
-    time = 40;
+    time = 59;
     timer.textContent = time;
     timerInterval = setInterval(() => {
         time--;
